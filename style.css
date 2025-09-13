@@ -1,0 +1,215 @@
+/* General Styles */
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.8;
+    color: #333;
+    background-color: #fdfdfd;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 30px 0;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+.logo {
+    font-size: 2.5em;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #000;
+    margin: 0;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #000;
+}
+
+/* Main Content */
+main {
+    padding: 40px 0;
+}
+
+.blog-post {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.blog-title {
+    font-size: 2.8em;
+    font-weight: normal;
+    color: #000;
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.blog-content p {
+    font-size: 1.1em;
+    margin-bottom: 1.5em;
+    text-align: justify;
+}
+
+.blog-content a {
+    color: #000;
+    text-decoration: underline;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.blog-content a:hover {
+    color: #555;
+}
+
+/* Page Content */
+.page-content {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.page-title {
+    font-size: 2.5em;
+    font-weight: normal;
+    color: #000;
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.page-content h3 {
+    font-size: 1.5em;
+    font-weight: normal;
+    color: #000;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-family: 'Georgia', serif;
+    font-size: 1em;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.btn {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #333;
+}
+
+/* Footer */
+footer {
+    background-color: #fff;
+    padding: 20px 0;
+    border-top: 1px solid #eee;
+    text-align: center;
+    font-size: 0.9em;
+    color: #777;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    header nav ul li {
+        margin: 0 15px;
+    }
+
+    .blog-post,
+    .page-content {
+        padding: 30px;
+    }
+
+    .blog-title {
+        font-size: 2.2em;
+    }
+
+    .page-title {
+        font-size: 2em;
+    }
+}
+
+@media (max-width: 480px) {
+    header nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header nav ul li {
+        margin: 10px 0;
+    }
+
+    .blog-title {
+        font-size: 1.8em;
+    }
+
+    .page-title {
+        font-size: 1.6em;
+    }
+
+    .blog-content p,
+    .page-content p {
+        font-size: 1em;
+    }
+}
+
